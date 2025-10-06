@@ -1,0 +1,3 @@
+# انبار
+class Warehouse:
+    pass
